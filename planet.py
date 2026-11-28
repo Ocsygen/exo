@@ -16,7 +16,7 @@ print(text2art("PROJECT SAGAN", space = 1 ))
 
 def explain_table():
     headers = [
-        (1, "Planet_Name", "The name of the planet."),
+        (1, "Planet_Name", "The name of the planets."),
         (2, "SNR_Emission_15_micron", "Signal-to-noise ratio of the planet's emission at 15 microns."),
         (3, "SNR_Emission_5_micron", "Signal-to-noise ratio of the planet's emission at 5 microns."),
         (4, "SNR_Transmission_K_mag", "Signal-to-noise ratio of the planet's transmission in the K magnitude band."),
